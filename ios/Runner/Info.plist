@@ -2,6 +2,11 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 	<dict>
+		<!-- Vi tri: cho tinh nang "San gan toi". Chi xin khi dang dung app. -->
+		<key>NSLocationWhenInUseUsageDescription</key>
+		<string>Ứng dụng dùng vị trí của bạn để hiển thị các sân gần bạn nhất. Vị trí gần đúng là đủ, và chỉ được lấy khi bạn bấm "Sân gần tôi".</string>
+		<key>NSMicrophoneUsageDescription</key>
+		<string>Ứng dụng dùng mic khi bạn ghi âm để gửi câu hỏi hoặc xác nhận đặt sân bằng giọng nói.</string>
 		<key>CFBundleDevelopmentRegion</key>
 		<string>$(DEVELOPMENT_LANGUAGE)</string>
 		<key>CFBundleDisplayName</key>
